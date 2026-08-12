@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# keep the rendered reel
+!reel/*.mp4
